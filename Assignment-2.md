@@ -69,7 +69,7 @@ Table Eevaluation Criteria
 
 EReffNo | ESectionA | ESectionAa | ESectionAb | ESectionB | ESectionBc | ESectionBd | ESectionC | ESectionC2 | ESectionC3 | ESectionC4
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-222333 | 02 | 20 | 3 | 4 | 20 | 10 | 10 | GOOD | DATABASE | PROGRAMMING | NO
+02 | 20 | 3 | 4 | 20 | 10 | 10 | GOOD | DATABASE | PROGRAMMING | NO
 
 Table PRAK02
 
