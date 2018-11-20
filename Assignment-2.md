@@ -1,4 +1,7 @@
-A | B | C | D
+Un-Normalized Form (UNF)
+
+
+Matric No | SName | Organization | Semester | Session | PRAK01 | PRAK02 | CID | CName | IID | IName | IDate | IReffNo | ISectionA | ISectionB | ISectionC | EName | EDate | EID | EReffNo | ESectionA | ESectionB | ESectionC 
 -- | -- | -- | --
 A1 | B1 | C1 | D1
 A1 | B1 | C1 | D2
