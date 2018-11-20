@@ -17,3 +17,68 @@ First Normal Form (1NF)
 Matric No | SName | Organization | Semester | Session | PRAK01 | PRAK02 | CID | CName | IID | IName | IDate | IReffNo | ISectionA | ISectionAa | ISectionAb | ISectionB | ISectionBc | ISectionBd | ISectionBe | ISectionBf | ISectionBg | ISectionC | ISectionCh | ISectionCi | ISectionCj | ISectionCk | EName | EDate | EID | EReffNo | ESectionA | ESectionAa | ESectionAb | ESectionB | ESectionBc | ESectionBd | ESectionC | ESectionC2 | ESectionC3 | ESectionC4 
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 234567 | SARAH BINTI ALI | ONE SOLUTION SDN BHD | 7 | 2017/2018 | 01 | 02 | STIX3912 | PRACTICUM | 000111 | DR YUSOF | 20/11/2018 | 01 | 20 | 10 | 10 | 20 | 3 | 10 | 2 | 3 | 2 | 20 | 2 | 4 | 4 | 10 | EN ZHAMRI | 19/11/2018 | 222333 | 02 | 20 | 3 | 4 | 20 | 10 | 10 | GOOD | DATABASE | PROGRAMMING | NO 
+
+
+Second Normal Form (2NF)
+
+Table Students
+
+Matric No | SName | Organization | Semester | Session 
+-- | -- | -- | -- | -- 
+234567 | SARAH BINTI ALI | ONE SOLUTION SDN BHD | 7 | 2017/2018
+
+Table Course
+
+CID | CName
+-- | --
+STIX3912 | PRACTICUM
+
+Table PRAK01
+
+PRAK01 | EName | EDate | EID | EReffNo | ESectionA | ESectionAa | ESectionAb | ESectionB | ESectionBc | ESectionBd | ESectionC | ESectionC2 | ESectionC3 | ESectionC4
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+01 | EN ZHAMRI | 19/11/2018 | 222333 | 02 | 20 | 3 | 4 | 20 | 10 | 10 | GOOD | DATABASE | PROGRAMMING | NO
+
+Table PRAK02
+
+PRAK02 | IID | IName | IDate | IReffNo | ISectionA | ISectionAa | ISectionAb | ISectionB | ISectionBc | ISectionBd | ISectionBe | ISectionBf | ISectionBg | ISectionC | ISectionCh | ISectionCi | ISectionCj | ISectionCk
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+02 | 000111 | DR YUSOF | 20/11/2018 | 01 | 20 | 10 | 10 | 20 | 3 | 10 | 2 | 3 | 2 | 20 | 2 | 4 | 4 | 10
+
+Third Normal Form (3NF)
+
+Table Students
+
+Matric No | SName | Organization | Semester | Session 
+-- | -- | -- | -- | -- 
+234567 | SARAH BINTI ALI | ONE SOLUTION SDN BHD | 7 | 2017/2018
+
+Table Course
+
+CID | CName
+-- | --
+STIX3912 | PRACTICUM
+
+Table PRAK01
+
+PRAK01 | EName | EDate | EID
+-- | -- | -- | --
+01 | EN ZHAMRI | 19/11/2018
+
+Table Eevaluation Criteria
+
+EReffNo | ESectionA | ESectionAa | ESectionAb | ESectionB | ESectionBc | ESectionBd | ESectionC | ESectionC2 | ESectionC3 | ESectionC4
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+222333 | 02 | 20 | 3 | 4 | 20 | 10 | 10 | GOOD | DATABASE | PROGRAMMING | NO
+
+Table PRAK02
+
+PRAK02 | IID | IName | IDate
+-- | -- | -- | --
+02 | 000111 | DR YUSOF | 20/11/2018
+
+Table Ievaluation Criteria
+
+IReffNo | ISectionA | ISectionAa | ISectionAb | ISectionB | ISectionBc | ISectionBd | ISectionBe | ISectionBf | ISectionBg | ISectionC | ISectionCh | ISectionCi | ISectionCj | ISectionCk
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+01 | 20 | 10 | 10 | 20 | 3 | 10 | 2 | 3 | 2 | 20 | 2 | 4 | 4 | 10
