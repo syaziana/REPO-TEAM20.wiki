@@ -1,15 +1,10 @@
 ## Insert Table
-//*insert table*//
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
-package insertable;
 
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.Statement;
+         package insertable;
+
+         import java.sql.Connection;
+         import java.sql.DriverManager;
+         import java.sql.Statement;
 
          @author Nuri Puspitasari Jafperi
          public class Insertable {
@@ -67,10 +62,5 @@ import java.sql.Statement;
    }
 }    
 
-//*select table *//
-package selecttable;
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.ResultSet;
-import java.sql.Statement;
-'''
+
+
