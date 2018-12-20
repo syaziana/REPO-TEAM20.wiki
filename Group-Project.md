@@ -103,7 +103,6 @@
          import java.sql.DriverManager;
          import java.sql.Statement;
 
-         @author Nuri Puspitasari Jafperi
          public class Insertable {
          public static void main(String args[]) {
          Connection c = null;
@@ -424,6 +423,13 @@
 ![02](https://github.com/syaziana/REPO-TEAM20/blob/master/updatetable_pgadminStudents.png)
 
 ## Delete table
+
+         package deletetable;
+
+         import java.sql.Connection;
+         import java.sql.DriverManager;
+         import java.sql.ResultSet;
+         import java.sql.Statement;
 
          public class DeleteTable {
          public static void main(String[] args) {
