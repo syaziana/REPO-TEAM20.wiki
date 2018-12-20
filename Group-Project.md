@@ -87,7 +87,7 @@
          Class.forName("org.postgresql.Driver");
          c = DriverManager
             .getConnection("jdbc:postgresql://localhost:5432/practicum",
-            "postgres", "syamiernuri");
+            "postgres", "**********");
          c.setAutoCommit(false);
          System.out.println("Opened database successfully");
 
@@ -222,3 +222,192 @@
 ![03](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun3.png)
 ![04](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun4.png)
 ![05](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun5.png)
+
+## Update Table
+
+         package updatetable;
+
+         import java.sql.Connection;
+         import java.sql.DriverManager;
+         import java.sql.ResultSet;
+         import java.sql.Statement;
+
+         public class UpdateTable {
+
+         public static void main( String args[] ) {
+         Connection c = null;
+         Statement stmt = null;
+         try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager
+            .getConnection("jdbc:postgresql://localhost:5432/practicum",
+            "postgres", "*********");
+         c.setAutoCommit(false);
+         System.out.println("Opened database successfully");
+
+         stmt = c.createStatement();
+         String student = "UPDATE STUDENT set Session= '2016/2017' where matricNo=234567;";
+         stmt.executeUpdate(student);
+         c.commit();
+
+         ResultSet rs = stmt.executeQuery( "SELECT * FROM STUDENT;" );
+         while ( rs.next() ) {
+            int matricNo = rs.getInt("matricNo");
+            String  sName = rs.getString("sName");
+            String Organization  = rs.getString("Organization");
+            int  Semester = rs.getInt("Semester");
+            String Session = rs.getString("Session");
+           System.out.println( "\nMATRIC NO    : " + matricNo );
+            System.out.println( "SNAME        : " + sName  );
+            System.out.println( "ORGANIZATION : " + Organization );
+            System.out.println( "SEMESTER     : " + Semester );
+            System.out.println( "SESSION      : " + Session);
+            System.out.println();
+         }
+         rs.close();
+         
+         String course = "UPDATE COURSE set CourseName= 'practicum' where courseID='STIX3912';";
+         stmt.executeUpdate(course);
+         c.commit();
+
+         ResultSet cs = stmt.executeQuery( "SELECT * FROM COURSE;" );
+         while ( cs.next() ) {
+            String courseID  =  cs.getString("courseID");
+            String CourseName =  cs.getString("CourseName");
+            System.out.println( "COURSE ID    : " + courseID );
+            System.out.println( "COURSE NAME  : " + CourseName ); 
+         }
+         cs.close();
+         
+         String prak01 = "UPDATE PRAK01 set EmployeeDate= '20/11/2018' where Prak01='01';";
+         stmt.executeUpdate(prak01);
+         c.commit();
+
+         ResultSet p1 = stmt.executeQuery( "SELECT * FROM PRAK01;" );
+         while ( p1.next() ) {
+            String Prak01 = p1.getString("Prak01");
+            int EmployeeID  = p1.getInt("EmployeeID");
+            String EmployeeName  = p1.getString("EmployeeName");
+            String EmployeeDate = p1.getString("EmployeeDate");
+            System.out.println( "\nPRAK01 ID    : " + Prak01 );
+            System.out.println( "EMPLOYEE ID  : " + EmployeeID  );
+            System.out.println( "EMPLOYEE NAME: " + EmployeeName );
+            System.out.println( "EMPLOYEE DATE: " + EmployeeDate );
+            System.out.println();
+         }
+         p1.close();
+         String prak02 = "UPDATE PRAK02 set InstructorDate= '28/11/2018' where Prak02='02';";
+         stmt.executeUpdate(prak02);
+         c.commit();
+
+         ResultSet p2 = stmt.executeQuery( "SELECT * FROM PRAK02;" );
+         while ( p2.next() ) {
+              String Prak02         = p2.getString("Prak02");
+            int InstructorID       = p2.getInt("InstructorID");
+            String InstructorDate  = p2.getString("InstructorDate");
+            String InstructorName  = p2.getString("InstructorName");
+            System.out.println( "\nPRAK02 ID    : " + Prak02 );
+            System.out.println( "INSTRUCTOR ID  : " + InstructorID  );
+            System.out.println( "INSTRUCTOR NAME: " + InstructorDate );
+            System.out.println( "INSTRUCTOR DATE: " + InstructorName );
+            System.out.println();
+         }
+         p2.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+      }
+      }
+
+![01](https://github.com/syaziana/REPO-TEAM20/blob/master/updateTablerun.png)
+![02](https://github.com/syaziana/REPO-TEAM20/blob/master/updatetable_pgadminStudents.png)
+
+## Delete table
+
+         public class DeleteTable {
+         public static void main(String[] args) {
+         Connection c = null;
+         Statement stmt = null;
+         try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager
+            .getConnection("jdbc:postgresql://localhost:5432/practicum",
+            "postgres", "**********");
+         c.setAutoCommit(false);
+         System.out.println("Opened database successfully");
+
+         stmt = c.createStatement();
+         String student = "DELETE from STUDENT where matricNo=234567;";
+         stmt.executeUpdate(student);
+         c.commit();
+
+         ResultSet rs = stmt.executeQuery( "SELECT * FROM STUDENT;" );
+         while ( rs.next() ) {
+            int matricNo = rs.getInt("matricNo");
+            String  sName = rs.getString("sName");
+            String Organization  = rs.getString("Organization");
+            int  Semester = rs.getInt("Semester");
+            String Session = rs.getString("Session");
+           System.out.println( "\nMATRIC NO    : " + matricNo );
+            System.out.println( "SNAME        : " + sName  );
+            System.out.println( "ORGANIZATION : " + Organization );
+            System.out.println( "SEMESTER     : " + Semester );
+            System.out.println( "SESSION      : " + Session);
+            System.out.println();
+         }
+         rs.close();
+         String prak01 = "DELETE from PRAK01 where EmployeeID=444555;";
+         stmt.executeUpdate(prak01);
+         c.commit();
+         
+         ResultSet p1 = stmt.executeQuery( "SELECT * FROM PRAK01;" );
+         while ( p1.next() ) {
+            String Prak01 = p1.getString("Prak01");
+            int EmployeeID  = p1.getInt("EmployeeID");
+            String EmployeeName  = p1.getString("EmployeeName");
+            String EmployeeDate = p1.getString("EmployeeDate");
+            System.out.println( "\nPRAK01 ID    : " + Prak01 );
+            System.out.println( "EMPLOYEE ID  : " + EmployeeID  );
+            System.out.println( "EMPLOYEE NAME: " + EmployeeName );
+            System.out.println( "EMPLOYEE DATE: " + EmployeeDate );
+            System.out.println();
+         }
+         p1.close();
+         String prak02 = "DELETE from PRAK02 where InstructorID=222333;";
+         stmt.executeUpdate(prak02);
+         c.commit();
+
+         ResultSet p2 = stmt.executeQuery( "SELECT * FROM PRAK02;" );
+         while ( p2.next() ) {
+              String Prak02         = p2.getString("Prak02");
+            int InstructorID       = p2.getInt("InstructorID");
+            String InstructorDate  = p2.getString("InstructorDate");
+            String InstructorName  = p2.getString("InstructorName");
+            System.out.println( "\nPRAK02 ID    : " + Prak02 );
+            System.out.println( "INSTRUCTOR ID  : " + InstructorID  );
+            System.out.println( "INSTRUCTOR NAME: " + InstructorDate );
+            System.out.println( "INSTRUCTOR DATE: " + InstructorName );
+            System.out.println();
+         }
+         p2.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+      }
+      }
+
+![latest](https://github.com/syaziana/REPO-TEAM20/blob/master/updatetable_pgadminStudents.png)
+![01](https://github.com/syaziana/REPO-TEAM20/blob/master/deletetablerun.png)
+![02](https://github.com/syaziana/REPO-TEAM20/blob/master/deletetableRun2.png)
+![03](https://github.com/syaziana/REPO-TEAM20/blob/master/deletetable_student.png)
+![04](https://github.com/syaziana/REPO-TEAM20/blob/master/deletetable_prak01.png)
+![05](https://github.com/syaziana/REPO-TEAM20/blob/master/deletetable_prak02.png)
+
