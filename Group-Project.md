@@ -65,6 +65,9 @@
 ![Insert Table](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_run.png)
 ![Student](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadminstudent.png)
 ![Course](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadmincourse.png)
-
+![image](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadminPRAK01.png)
+![Employee](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadminETABLEEVALUATIONCRITERIA.png)
+![image](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadminPRAK02.png)
+![Instructor](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadminITABLEEVALUATIONCRITERIA.png)
 
 
