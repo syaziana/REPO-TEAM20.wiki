@@ -411,3 +411,19 @@
 ![04](https://github.com/syaziana/REPO-TEAM20/blob/master/deletetable_prak01.png)
 ![05](https://github.com/syaziana/REPO-TEAM20/blob/master/deletetable_prak02.png)
 
+## VIDEO PRESENTATION
+[https://youtu.be/1xwFXfazaxc](https://youtu.be/1xwFXfazaxc)
+
+## REFERENCES
+
+Alexander, A. (2017, august 18). A Java MySQL. Retrieved from [https://alvinalexander.com/java/java-mysql-select-query-example](https://alvinalexander.com/java/java-mysql-select-query-example)
+
+Muteti, M. (2017, September 24). Youtube. Retrieved from [https://www.youtube.com/watch?v=za9yrIGPQL8](https://www.youtube.com/watch?v=za9yrIGPQL8)
+
+PgAdmin. (2009, march 5). Retrieved from [https://www.pgadmin.org/download/](https://www.pgadmin.org/download/)
+
+Tutorial Point. (2018). Retrieved from [https://www.tutorialspoint.com/postgresql/postgresql_java.htm]
+
+UUM. (2016, september 17). Collage of Art and Sciences. Retrieved from [http://ppacas.uum.edu.my/index.php/practicum/download](http://ppacas.uum.edu.my/index.php/practicum/download)
+
+UUM. (2018, January 15). School of Computing. Retrieved from [http://soc.uum.edu.my/](http://soc.uum.edu.my/)
