@@ -11,12 +11,12 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
 
-
-public class Insertable {
-public static void main(String args[]) {
-      Connection c = null;
-      Statement stmt = null;
-      try {
+         @author Nuri Puspitasari Jafperi
+         public class Insertable {
+         public static void main(String args[]) {
+         Connection c = null;
+         Statement stmt = null;
+         try {
          Class.forName("org.postgresql.Driver");
          c = DriverManager
              .getConnection("jdbc:postgresql://localhost:5432/practicum",
