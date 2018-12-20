@@ -70,4 +70,155 @@
 ![image](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadminPRAK02.png)
 ![Instructor](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_pgadminITABLEEVALUATIONCRITERIA.png)
 
+## Select Table
 
+         package selecttable;
+         import java.sql.Connection;
+         import java.sql.DriverManager;
+         import java.sql.ResultSet;
+         import java.sql.Statement;
+
+         public class SELECTTABLE {
+
+         public static void main( String args[] ) {
+         Connection c = null;
+         Statement stmt = null;
+         try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager
+            .getConnection("jdbc:postgresql://localhost:5432/practicum",
+            "postgres", "syamiernuri");
+         c.setAutoCommit(false);
+         System.out.println("Opened database successfully");
+
+         stmt = c.createStatement();
+         ResultSet student = stmt.executeQuery( "SELECT * FROM STUDENT;" );
+         while ( student.next() ) {
+            int matricNo = student.getInt("matricNo");
+            String  sName = student.getString("sName");
+            String Organization  = student.getString("Organization");
+            int Semester = student.getInt("Semester");
+            String Session = student.getString("Session");
+            System.out.println( "\nMATRIC NO    : " + matricNo );
+            System.out.println( "SNAME        : " + sName  );
+            System.out.println( "ORGANIZATION : " + Organization );
+            System.out.println( "SEMESTER     : " + Semester );
+            System.out.println( "SESSION      : " + Session);
+            System.out.println();
+         }
+         student.close();
+         ResultSet course = stmt.executeQuery( "SELECT * FROM COURSE;" );
+         while ( course.next() ) {
+            String courseID  =  course.getString("courseID");
+            String CourseName =  course.getString("CourseName");
+            System.out.println( "COURSE ID    : " + courseID );
+            System.out.println( "COURSE NAME  : " + CourseName );           
+            System.out.println();
+         }
+         course.close();
+         
+                ResultSet prak01 = stmt.executeQuery( "SELECT * FROM PRAK01;" );
+         while ( prak01.next() ) {
+            String Prak01 = prak01.getString("Prak01");
+            int EmployeeID  = prak01.getInt("EmployeeID");
+            String EmployeeName  = prak01.getString("EmployeeName");
+            String EmployeeDate = prak01.getString("EmployeeDate");
+            System.out.println( "\nPRAK01 ID    : " + Prak01 );
+            System.out.println( "EMPLOYEE ID  : " + EmployeeID  );
+            System.out.println( "EMPLOYEE NAME: " + EmployeeName );
+            System.out.println( "EMPLOYEE DATE: " + EmployeeDate );
+            System.out.println();
+         }
+         prak01.close();
+         
+         ResultSet ETableEvaluationCriteria= stmt.executeQuery( "SELECT * FROM ETABLEEVALUATIONCRITERIA;" );
+         while ( ETableEvaluationCriteria.next() ) {
+            String EmployeeReffNo = ETableEvaluationCriteria.getString("EmployeeReffNo");
+            int ESectionA     = ETableEvaluationCriteria.getInt    ("ESectionA");
+            int ESectionAa    = ETableEvaluationCriteria.getInt    ("ESectionAa");
+            int ESectionAb    = ETableEvaluationCriteria.getInt    ("ESectionAb");
+            String ESectionB  = ETableEvaluationCriteria.getString ("ESectionB");
+            int ESectionBc    = ETableEvaluationCriteria.getInt    ("ESectionBc");
+            int ESectionBd    = ETableEvaluationCriteria.getInt    ("ESectionBd");
+            String ESectionC  = ETableEvaluationCriteria.getString ("ESectionC");
+            String ESectionC2 = ETableEvaluationCriteria.getString ("ESectionC2");
+            String ESectionC3 = ETableEvaluationCriteria.getString ("ESectionC3");
+            String ESectionC4 = ETableEvaluationCriteria.getString ("ESectionC4");
+            System.out.println( "EMPLOYEE REFF NO       : " + EmployeeReffNo );
+            System.out.println( "TOTAL VALUE SECTION A  : " + ESectionA  );
+            System.out.println( "VALUE OF SECTION A-a   : " + ESectionAa );
+            System.out.println( "VALUE OF SECTION A-b   : " + ESectionAb );
+            System.out.println( "TOTAL VALUE SECTION B  : " + ESectionB  );
+            System.out.println( "VALUE OF SECTION B-c   : " + ESectionBc );
+            System.out.println( "VALUE OF SECTION B-d   : " + ESectionBd );
+            System.out.println( "TOTAL VALUE SECTION C  : " + ESectionC  );
+            System.out.println( "VALUE OF SECTION C-2   : " + ESectionC2 );
+            System.out.println( "VALUE OF SECTION C-3   : " + ESectionC3 );
+            System.out.println( "VALUE OF SECTION C-4   : " + ESectionC4 );
+            System.out.println();
+         }
+         ETableEvaluationCriteria.close();
+         
+         ResultSet prak02 = stmt.executeQuery( "SELECT * FROM PRAK02;" );
+         while ( prak02.next() ) {
+            String Prak02         = prak02.getString("Prak02");
+            int InstructorID       = prak02.getInt("InstructorID");
+            String InstructorDate  = prak02.getString("InstructorDate");
+            String InstructorName  = prak02.getString("InstructorName");
+            System.out.println( "\nPRAK02 ID    : " + Prak02 );
+            System.out.println( "INSTRUCTOR ID  : " + InstructorID  );
+            System.out.println( "INSTRUCTOR NAME: " + InstructorDate );
+            System.out.println( "INSTRUCTOR DATE: " + InstructorName );
+            System.out.println();
+         }
+         prak02.close();
+          ResultSet ITableEvaluationCriteria= stmt.executeQuery( "SELECT * FROM ITABLEEVALUATIONCRITERIA;" );
+         while ( ITableEvaluationCriteria.next() ) {
+            String InstructorReffNo = ITableEvaluationCriteria.getString("InstructorReffNo");
+            int ISectionA   = ITableEvaluationCriteria.getInt    ("ISectionA");
+            int ISectionAa  = ITableEvaluationCriteria.getInt    ("ISectionAa");
+            int ISectionAb  = ITableEvaluationCriteria.getInt    ("ISectionAb");
+            int ISectionB   = ITableEvaluationCriteria.getInt    ("ISectionB");
+            int ISectionBc  = ITableEvaluationCriteria.getInt    ("ISectionBc");
+            int ISectionBd  = ITableEvaluationCriteria.getInt    ("ISectionBd");
+            int ISectionBe  = ITableEvaluationCriteria.getInt    ("ISectionBe");
+            int ISectionBf  = ITableEvaluationCriteria.getInt    ("ISectionBf");
+            int ISectionBg  = ITableEvaluationCriteria.getInt    ("ISectionBg");
+            int ISectionC   =ITableEvaluationCriteria.getInt     ("ISectionC");
+            int ISectionCh  = ITableEvaluationCriteria.getInt    ("ISectionCh");
+            int ISectionCi  = ITableEvaluationCriteria.getInt    ("ISectionCi");
+            int ISectionCj  = ITableEvaluationCriteria.getInt    ("ISectionCj");
+            int ISectionCk  = ITableEvaluationCriteria.getInt    ("ISectionCk");
+            System.out.println( "INSTRUCTOR REFF NO       : " + InstructorReffNo);
+            System.out.println( "TOTAL VALUE SECTION A  : " + ISectionA  );
+            System.out.println( "VALUE OF SECTION A-a   : " + ISectionAa );
+            System.out.println( "VALUE OF SECTION A-b   : " + ISectionAb );
+            System.out.println( "TOTAL VALUE SECTION B  : " + ISectionB  );
+            System.out.println( "VALUE OF SECTION B-c   : " + ISectionBc );
+            System.out.println( "VALUE OF SECTION B-d   : " + ISectionBd );
+            System.out.println( "VALUE OF SECTION B-e   : " + ISectionBe );
+            System.out.println( "VALUE OF SECTION B-f   : " + ISectionBf );
+            System.out.println( "VALUE OF SECTION B-g   : " + ISectionBg );
+            System.out.println( "TOTAL VALUE SECTION C  : " + ISectionC  );
+            System.out.println( "VALUE OF SECTION C-h   : " + ISectionCh );
+            System.out.println( "VALUE OF SECTION C-i   : " + ISectionCi );
+            System.out.println( "VALUE OF SECTION C-j   : " + ISectionCj );
+            System.out.println( "VALUE OF SECTION C-k   : " + ISectionCk );
+            System.out.println();
+         }
+         ITableEvaluationCriteria.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+      }
+      }
+
+![01](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun.png)
+![02](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun2.png)
+![03](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun3.png)
+![04](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun4.png)
+![05](https://github.com/syaziana/REPO-TEAM20/blob/master/selecttablerun5.png)
