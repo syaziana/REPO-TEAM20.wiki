@@ -1,3 +1,100 @@
+## Create Table
+
+         import java.sql.*;
+         import java.sql.Connection;
+         import java.sql.DriverManager;
+         import java.sql.Statement;
+
+
+         public class JdbcTry {
+         public static void main(String args[]) {
+         Connection c = null;
+         Statement stmt = null;
+         try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager
+            .getConnection("jdbc:postgresql://localhost:5432/practicum",
+            "postgres", "**********");
+     
+      System.out.println("Opened database successfully");
+    stmt = c.createStatement();
+      
+       String Student   = "CREATE TABLE STUDENT " +
+            "(matricNo         INT PRIMARY KEY   NOT NULL, "  +
+            " sName            TEXT              NOT NULL, "  +
+            " Organization     TEXT              NOT NULL, "  +
+            " Semester         INT               NOT NULL, "  +
+            " Session          CHAR(50) )";
+         stmt.executeUpdate(Student);
+         
+      String Course   = "CREATE TABLE COURSE " +
+            "(courseID         CHAR(24)               NOT NULL, "  +
+            " CourseName       TEXT                   NOT NULL) ";
+         stmt.executeUpdate(Course);   
+         
+      String Prak01   = "CREATE TABLE PRAK01 " +
+            "(Prak01         CHAR(24)               NOT NULL, "  +
+            " EmployeeID     INT     PRIMARY KEY    NOT NULL, "  +
+            " EmployeeName   TEXT                   NOT NULL, "  +
+            " EmployeeDate   CHAR(24)               NOT NULL) ";           
+           stmt.executeUpdate(Prak01);
+
+      String ETableEvaluationCriteria   = "CREATE TABLE ETABLEEVALUATIONCRITERIA " +
+           
+           " (EmployeeReffNo  CHAR(24)  NOT NULL," +
+           " ESectionA        INT , "   +
+           " ESectionAa       INT , "   +
+           " ESectionAb       INT , "   +
+           " ESectionB        CHAR(24) , "   +
+           " ESectionBc       INT , "   +
+           " ESectionBd       INT , "   +
+           " ESectionC        CHAR(24), "   +
+           " ESectionC2       TEXT, "   +
+           " ESectionC3       TEXT, "   +
+           " ESectionC4       TEXT) " ;
+      stmt.executeUpdate(ETableEvaluationCriteria);        
+     
+      String Prak02   = "CREATE TABLE PRAK02 " +
+            "(Prak02         CHAR(24)    NOT NULL, "  +
+            " InstructorID   INT     PRIMARY KEY    NOT NULL, "  +
+            " InstructorDate CHAR(24)               NOT NULL, "  +
+            " InstructorName TEXT                   NOT NULL) " ; 
+      stmt.executeUpdate(Prak02);
+      
+      String ITableEvaluationCriteria   = "CREATE TABLE ITABLEEVALUATIONCRITERIA " +
+            "( InstructorReffNo   CHAR(24)  NOT NULL," +
+            " ISectionA           INT,"  +
+            " ISectionAa          INT,"  +
+            " ISectionAb          INT,"  +
+            " ISectionB           INT,"  +
+            " ISectionBc          INT,"  +
+            " ISectionBd          INT,"  +
+            " ISectionBe          INT,"  +
+            " ISectionBf          INT,"  +
+            " ISectionBg          INT,"  +
+            " ISectionC           INT,"  +
+            " ISectionCh          INT,"  +
+            " ISectionCi          INT,"  +
+            " ISectionCj          INT,"  +
+            " ISectionCk          INT)";       
+             
+      stmt.executeUpdate(ITableEvaluationCriteria);              
+     
+         
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Table created successfully");
+     }
+     }
+
+![01](https://github.com/syaziana/REPO-TEAM20/blob/master/jdbcrun.png)
+![02](https://github.com/syaziana/REPO-TEAM20/blob/master/jdbc_pgadmin.png)
+![03](https://github.com/syaziana/REPO-TEAM20/blob/master/tableInPgAdmin.png)
+
 ## Insert Table
 
          package insertable;
