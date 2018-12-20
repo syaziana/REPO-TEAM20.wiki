@@ -15,7 +15,7 @@
          Class.forName("org.postgresql.Driver");
          c = DriverManager
              .getConnection("jdbc:postgresql://localhost:5432/practicum",
-            "postgres", "syamiernuri");
+            "postgres", "**********");
          c.setAutoCommit(false);
          System.out.println("Opened database successfully");
 
@@ -59,8 +59,8 @@
          System.exit(0);
       }
       System.out.println("Records created successfully");
-   }
-}    
+      }
+      }    
 
 
 
