@@ -3,11 +3,11 @@
 ![EnhanceImage](https://github.com/syaziana/REPO-TEAM20/blob/master/Enhance%20Entity%20Relation%20Diagram.jpeg)
 
 
-**VIDEO PRESENTATION**
+## VIDEO PRESENTATION
 
 [ https://youtu.be/ja9XNxmm5jI]( https://youtu.be/ja9XNxmm5jI)
 
-**References**
+## REFERENCES
 
 Ahlawat, A. (n.d.). DBMS & SQL. Retrieved from Normalization of Database: [https://www.studytonight.com/dbms/database-normalization.php](https://www.studytonight.com/dbms/database-normalization.php)
 
