@@ -11,7 +11,7 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
 
-@author Nuri Puspitasari Jafperi
+
 public class Insertable {
 public static void main(String args[]) {
       Connection c = null;
