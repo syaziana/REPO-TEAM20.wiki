@@ -62,5 +62,6 @@
       }
       }    
 
+![Insert Table](https://github.com/syaziana/REPO-TEAM20/blob/master/inserttable_run.png)
 
 
